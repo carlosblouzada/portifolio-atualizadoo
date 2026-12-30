@@ -1,24 +1,24 @@
 export const site = {
   name: 'Carlos Bergson',
   fullName: 'Carlos Bergson Cruz Louzada',
-  title: 'Software Developer & CTO',
+  title: 'Desenvolvedor Full-Stack e Suporte de TI no Brasil',
   logo: '/icons/logo.svg',
   logoPng: '/icons/logo.png',
   logoAlt: 'Logo Carlos Bergson',
-  email: 'carlosbergson@outlook.com',
+  email: 'carloslbergson@gmail.com',
   phone: '+55 48 92003-2538',
   whatsapp: 'https://wa.me/5548920032538',
-  location: 'São José, SC, Brasil',
+  location: 'Brasil · Remoto para Brasil e Portugal (horário de Portugal)',
   website: 'https://louzadatech.com',
-  siteUrl: 'https://portifolio-carlos-louzada.netlify.app',
+  siteUrl: 'https://portifolio-atualizadoo-mu.vercel.app',
   description:
-    'Portfólio de Carlos Bergson — desenvolvedor full-stack, CTO e líder de tecnologia. Produtos, experiência e contato.',
+    'Portfólio de Carlos Bergson — Desenvolvedor Full-Stack e Suporte de TI no Brasil. Sistemas sob medida, ecommerce Shopify, automações e agentes de IA no WhatsApp.',
   ogImage: '/images/profile/atual.jpeg',
   profileImage: '/images/profile/atual.jpeg',
   social: [
     {
       name: 'GitHub',
-      url: 'https://github.com/cblouzada',
+      url: 'https://github.com/carlosblouzada',
       icon: '/icons/icons8-github-45.png',
     },
     {
@@ -40,9 +40,9 @@ export const site = {
   nav: [
     { label: 'Início', href: '/' },
     { label: 'Sobre', href: '/about' },
-    { label: 'Experiências', href: '/experience' },
+    { label: 'Experiência', href: '/experience' },
     { label: 'Formação', href: '/education' },
     { label: 'Certificados', href: '/certificates' },
-    { label: 'Produtos', href: '/projects' },
+    { label: 'Projetos', href: '/projects' },
   ],
 } as const;

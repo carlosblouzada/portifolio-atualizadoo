@@ -14,8 +14,9 @@ const content = pageContent[locale].home;
       <div class="home-hero-text">
         <h1>
           <span class="home-hero-name">{site.name}</span>
-          <span class="home-hero-role">{site.title}</span>
+          <span class="home-hero-role">{content.role}</span>
         </h1>
+        <p class="home-hero-availability">{content.availability}</p>
         <p class="home-hero-tagline">{content.tagline}</p>
         <div class="home-hero-actions">
           <a href={localizePath(content.workHref, locale)} class="about-btn about-btn--primary">
@@ -23,6 +24,9 @@ const content = pageContent[locale].home;
           </a>
           <a href={content.contactHref} class="about-btn about-btn--secondary">
             {content.contactCta}
+          </a>
+          <a href={content.resumeHref} class="about-btn about-btn--secondary">
+            {content.resumeCta}
           </a>
         </div>
       </div>

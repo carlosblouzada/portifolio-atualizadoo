@@ -38,7 +38,9 @@ const { resume, showActions = true } = Astro.props;
       <p class="resume-location">{resume.location} · {site.phone}</p>
       <div class="resume-contact">
         <a href={`mailto:${site.email}`}>{site.email}</a>
+        <a href={site.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         <a href={site.social[1].url} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href={site.social[0].url} target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href={site.website} target="_blank" rel="noopener noreferrer">louzadatech.com</a>
       </div>
     </div>

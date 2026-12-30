@@ -40,6 +40,10 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  width: 100%;
+  min-height: 160px;
+  padding: 1.5rem;
+  box-sizing: border-box;
   background:
     radial-gradient(circle at 20% 80%, hsl(var(--poster-hue) 70% 45% / 0.35), transparent 55%),
     radial-gradient(circle at 80% 20%, hsl(var(--poster-hue) 80% 60% / 0.25), transparent 50%),
@@ -51,6 +55,7 @@
   background: var(--logo-bg);
   width: 100%;
   min-height: 220px;
+  padding: 0;
   aspect-ratio: 16 / 10;
 }
 
@@ -64,6 +69,11 @@
   box-sizing: border-box;
 }
 
+.project-card-poster-logo--cover {
+  object-fit: cover;
+  padding: 0 !important;
+}
+
 .project-card-poster--logo .project-card-poster-year {
   color: rgba(255, 255, 255, 0.92);
   background: rgba(0, 0, 0, 0.55);
@@ -71,12 +81,12 @@
 }
 
 .project-card-poster-initials {
-  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-size: clamp(2.25rem, 6vw, 3.25rem);
   font-weight: 700;
   letter-spacing: 0.08em;
+  line-height: 1;
   color: rgba(255, 255, 255, 0.92);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-  min-height: 140px;
 }
 
 .project-card-poster-year {
@@ -101,6 +111,35 @@
 
 .project-card-header {
   margin-bottom: 0.5rem;
+}
+
+.project-card-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.project-card-status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  border: 1px solid var(--color-card-border);
+  border-radius: 999px;
+  padding: 0.15rem 0.625rem;
+  white-space: nowrap;
+}
+
+.project-card-problem {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin-bottom: 0.5rem;
+  line-height: 1.55;
+}
+
+.project-card-problem strong {
+  color: var(--color-text);
 }
 
 .project-card h2 {
@@ -189,9 +228,15 @@
     min-height: 260px;
   }
 
+  .project-card-poster {
+    flex: 0 0 240px;
+    width: 240px;
+    min-height: 260px;
+  }
+
   .project-card-poster--logo {
-    flex: 0 0 300px;
-    width: 300px;
+    flex: 0 0 240px;
+    width: 240px;
     min-height: 260px;
     aspect-ratio: auto;
   }
@@ -202,10 +247,11 @@
 }
 
 @media (min-width: 900px) {
+  .project-card-poster,
   .project-card-poster--logo {
-    flex-basis: 340px;
-    width: 340px;
-    min-height: 280px;
+    flex-basis: 280px;
+    width: 280px;
+    min-height: 260px;
   }
 
   .project-card-poster-logo {

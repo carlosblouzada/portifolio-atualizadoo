@@ -25,7 +25,15 @@ const ui = uiByLocale[locale];
   >
     {
       project.logo ? (
-        <img src={project.logo} alt="" class="project-card-poster-logo" loading="lazy" />
+        <img
+          src={project.logo}
+          alt=""
+          class:list={[
+            'project-card-poster-logo',
+            { 'project-card-poster-logo--cover': project.logoFit === 'cover' },
+          ]}
+          loading="lazy"
+        />
       ) : (
         <span class="project-card-poster-initials">{project.poster.initials}</span>
       )
@@ -34,10 +42,20 @@ const ui = uiByLocale[locale];
   </div>
   <div class="project-card-content">
     <div class="project-card-header">
-      <h2>{project.title}</h2>
+      <div class="project-card-title-row">
+        <h2>{project.title}</h2>
+        {project.status && <span class="project-card-status">{project.status}</span>}
+      </div>
       {project.role && <p class="project-card-role">{project.role}</p>}
       {project.subtitle && <p class="project-card-subtitle">{project.subtitle}</p>}
     </div>
+    {
+      project.problem && (
+        <p class="project-card-problem">
+          <strong>{locale === 'pt' ? 'Problema:' : 'Problem:'}</strong> {project.problem}
+        </p>
+      )
+    }
     <p class="project-card-description">{project.description}</p>
     <div class="project-card-stacks">
       <span class="project-card-stacks-label">{ui.technologies}</span>

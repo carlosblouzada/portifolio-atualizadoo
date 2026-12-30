@@ -13,63 +13,60 @@ export interface ExperienceItem {
 
 export const experiences: ExperienceItem[] = [
   {
-    role: 'CEO & Founder',
-    company: 'InRumo',
-    type: 'Tempo integral · No local',
+    role: 'Fundador & Desenvolvedor Full-Stack',
+    company: 'Louzada Tech',
+    type: 'Atuação própria (CNPJ ativo) · Remoto',
     description:
-      'Fundei a InRumo com a convicção de que motorista de aplicativo é empresário e merece dados para tomar decisões inteligentes.',
+      'Desenvolvimento full-stack, ecommerce Shopify, automações com n8n e WhatsApp, agentes de IA e suporte técnico para clientes no Brasil e em Portugal.',
     highlights: [
-      'Liderança de produto, estratégia e crescimento da plataforma',
-      'Análise de corridas, cálculo de lucro real e inteligência operacional em tempo real',
-      'Transformação da gestão financeira de motoristas de aplicativo',
+      'Entrega de sistemas sob medida como Kentro Backup (WhatsApp para farmácia de manipulação) e Zero1 (app e estoque com alertas no WhatsApp)',
+      'Desenvolvimento de loja com front-end próprio integrada à Shopify',
+      'Deploy e sustentação em Docker e VPS com atendimento direto ao cliente',
     ],
-    skills: ['product', 'typescript', 'nodejs'],
-    location: 'Florianópolis, SC',
-    period: 'jan 2026 - o momento',
+    skills: ['react', 'nextjs', 'typescript', 'nodejs', 'php', 'python', 'n8n', 'evolutionApi', 'docker', 'vps', 'mcp'],
+    location: 'Brasil · Remoto (Brasil e Portugal)',
+    period: 'jul 2025 - o momento',
   },
   {
-    role: 'CEO / Desenvolvedor de Software',
-    company: 'Louzada Tech',
-    type: 'Autônomo · Remoto',
+    role: 'Cofundador & Desenvolvedor',
+    company: 'InRumo',
+    type: 'Projeto paralelo · Dedicação parcial',
     description:
-      'Liderança do ciclo completo de desenvolvimento — da ideação ao deploy — com React.js, TypeScript, Node.js, PostgreSQL e Supabase.',
+      'Atuação em tempo parcial como cofundador no desenvolvimento de plataforma de gestão financeira e inteligência operacional para motoristas de aplicativo.',
     highlights: [
-      'Estratégia de produto, requisitos e priorização de features para clientes',
-      'Sistemas web modernos com REST APIs e fluxos assistidos por IA',
-      'Gestão ágil (Scrum/Kanban) com foco em entregas consistentes',
+      'Apoio em produto e arquitetura da aplicação',
+      'Análise de corridas e cálculo de lucro real em tempo real',
     ],
-    skills: ['typescript', 'react', 'nodejs', 'git'],
-    location: 'São José, SC',
-    period: 'jul 2025 - o momento',
+    skills: ['product', 'typescript', 'nodejs', 'react'],
+    location: 'Florianópolis, SC · Remoto',
+    period: 'jan 2026 - o momento',
   },
   {
     role: 'Product Owner',
     company: 'Impulse RH Consultoria',
-    type: 'Terceirizado · Remoto',
+    type: 'Consultoria sob demanda · Remoto',
     description:
-      'Gestão de backlog, priorização e alinhamento entre clientes, stakeholders e times de desenvolvimento.',
+      'Apoio sob demanda em gestão de backlog, priorização e alinhamento entre clientes, stakeholders e time de desenvolvimento.',
     highlights: [
       'Definição de prioridades com metodologias ágeis',
-      'Entregas contínuas com foco em valor para o negócio',
-      'Melhoria constante dos processos de produto',
+      'Escrita de requisitos e acompanhamento de entregas',
     ],
     skills: ['product', 'agile'],
-    location: 'Pará, Brasil',
+    location: 'Pará, Brasil · Remoto',
     period: 'mar 2025 - o momento',
   },
   {
-    role: 'CTO',
+    role: 'Líder Técnico & Desenvolvedor Full-Stack',
     company: 'MagiWorks',
-    type: 'Tempo integral · Remoto',
+    type: 'Por projeto · Dedicação parcial · Remoto',
     description:
-      'Liderança técnica responsável por arquitetura, infraestrutura e coordenação de times multidisciplinares.',
+      'Apoio técnico por projeto em arquitetura, banco de dados e entregas full-stack de plataforma marketplace de serviços digitais.',
     highlights: [
-      'Definição de arquitetura e infraestrutura para escalabilidade e segurança',
-      'Coordenação de times de desenvolvimento, design e infraestrutura',
-      'Implementação de processos ágeis e avaliação de novas tecnologias',
+      'Definição de arquitetura e integrações de API',
+      'Apoio técnico ao time de desenvolvimento e infraestrutura',
     ],
     skills: ['typescript', 'react', 'nodejs', 'git', 'linux'],
-    location: 'Florianópolis, SC',
+    location: 'Florianópolis, SC · Remoto',
     period: 'jan 2025 - o momento',
   },
   {
@@ -236,26 +233,38 @@ export const experiences: ExperienceItem[] = [
 
 export const education: ExperienceItem[] = [
   {
-    role: 'Análise e Desenvolvimento de Sistemas',
-    company: 'UniBF',
-    type: 'Tecnólogo · EAD',
+    role: 'Análise e Desenvolvimento de Sistemas (ADS)',
+    company: 'ETEP',
+    type: 'Tecnólogo · Concluído',
     description:
       'Curso superior de tecnólogo em Análise e Desenvolvimento de Sistemas (ADS), com formação prática para projetar, implementar, testar e manter sistemas computacionais.',
-    period: 'mai 2025 - out 2026',
+    period: 'Concluído em 18/11/2026',
   },
   {
     role: 'Engenharia de Software',
-    company: 'UniCesumar',
-    type: 'Bacharelado · EAD',
+    company: 'UniFatecie',
+    type: 'Bacharelado · Em curso',
     description:
       'Bacharelado em Engenharia de Software, com foco em ciclo de vida de software, arquitetura de sistemas, qualidade e engenharia de requisitos.',
-    highlights: [
-      'Fundamentos e Arquitetura de Computadores',
-      'Estudo contemporâneo e transversal',
-      'Desenvolvimento, otimização e avaliação de software',
-    ],
     skills: ['softwareEngineering', 'logicProgramming'],
-    period: 'set 2023 - out 2027',
+    period: 'Em curso',
+  },
+  {
+    role: 'Pós-graduação em Docência',
+    company: 'FACUVALE',
+    type: 'Pós-graduação · Em curso',
+    description:
+      'Pós-graduação em Docência voltada à didática, ensino superior e compartilhamento estruturado de conhecimento técnico.',
+    period: 'Em curso',
+  },
+  {
+    role: 'MCP Introdutório e Avançado (MCP Advanced)',
+    company: 'Claude Academy',
+    type: 'Especialização · Concluído',
+    description:
+      'Formação em Model Context Protocol (MCP) introdutório e avançado, aplicada na criação e publicação de servidor MCP próprio em Python no GitHub.',
+    skills: ['mcp', 'python'],
+    period: 'Concluído',
   },
   {
     role: 'Desenvolvimento Web Full Stack',
@@ -270,63 +279,60 @@ export const education: ExperienceItem[] = [
 
 export const experiencesEn: ExperienceItem[] = [
   {
-    role: 'CEO & Founder',
-    company: 'InRumo',
-    type: 'Full-time · On-site',
+    role: 'Founder & Full-Stack Developer',
+    company: 'Louzada Tech',
+    type: 'Independent practice (active CNPJ) · Remote',
     description:
-      'Founded InRumo with the belief that app-based drivers are business owners and deserve data to make smarter decisions.',
+      'Full-stack development, Shopify ecommerce, n8n and WhatsApp automations, AI agents, and IT support for clients in Brazil and Portugal.',
     highlights: [
-      'Product leadership, strategy, and platform growth',
-      'Ride analysis, real profit calculation, and real-time operational intelligence',
-      'Digital transformation of financial management for app-based drivers',
+      'Delivered custom systems including Kentro Backup (WhatsApp backup for a compounding pharmacy) and Zero1 (burger restaurant app and inventory with WhatsApp alerts)',
+      'Built custom front-end storefront connected to Shopify',
+      'Docker and VPS deployment with direct client support',
     ],
-    skills: ['product', 'typescript', 'nodejs'],
-    location: 'Florianópolis, SC',
-    period: 'Jan 2026 - Present',
+    skills: ['react', 'nextjs', 'typescript', 'nodejs', 'php', 'python', 'n8n', 'evolutionApi', 'docker', 'vps', 'mcp'],
+    location: 'Brazil · Remote (Brazil & Portugal)',
+    period: 'Jul 2025 - Present',
   },
   {
-    role: 'CEO / Software Developer',
-    company: 'Louzada Tech',
-    type: 'Self-employed · Remote',
+    role: 'Co-founder & Developer',
+    company: 'InRumo',
+    type: 'Side project · Part-time dedication',
     description:
-      'Lead the full development lifecycle — from ideation to deployment — with React.js, TypeScript, Node.js, PostgreSQL, and Supabase.',
+      'Part-time co-founder contributing to a financial management and operational intelligence platform for app-based drivers.',
     highlights: [
-      'Product strategy, requirements, and feature prioritization for clients',
-      'Modern web systems with REST APIs and AI-assisted workflows',
-      'Agile management (Scrum/Kanban) focused on consistent delivery',
+      'Product and application architecture support',
+      'Ride analysis and real-time net profit calculation',
     ],
-    skills: ['typescript', 'react', 'nodejs', 'git'],
-    location: 'São José, SC',
-    period: 'Jul 2025 - Present',
+    skills: ['product', 'typescript', 'nodejs', 'react'],
+    location: 'Florianópolis, SC · Remote',
+    period: 'Jan 2026 - Present',
   },
   {
     role: 'Product Owner',
     company: 'Impulse RH Consultoria',
-    type: 'Contract · Remote',
+    type: 'On-demand consultancy · Remote',
     description:
-      'Backlog management, prioritization, and alignment between clients, stakeholders, and development teams.',
+      'On-demand support in backlog management, prioritization, and alignment between clients, stakeholders, and developers.',
     highlights: [
       'Priority definition using agile methodologies',
-      'Continuous delivery focused on business value',
-      'Ongoing improvement of product processes',
+      'Requirements writing and delivery tracking',
     ],
     skills: ['product', 'agile'],
-    location: 'Pará, Brazil',
+    location: 'Pará, Brazil · Remote',
     period: 'Mar 2025 - Present',
   },
   {
-    role: 'CTO',
+    role: 'Technical Lead & Full-Stack Developer',
     company: 'MagiWorks',
-    type: 'Full-time · Remote',
+    type: 'Project-based · Part-time dedication · Remote',
     description:
-      'Technical leadership responsible for architecture, infrastructure, and coordination of multidisciplinary teams.',
+      'Project-based technical support in architecture, database design, and full-stack delivery for a digital services marketplace.',
     highlights: [
-      'Architecture and infrastructure definition for scalability and security',
-      'Coordination of development, design, and infrastructure teams',
-      'Implementation of agile processes and evaluation of new technologies',
+      'Architecture definition and API integrations',
+      'Technical support for development and infrastructure workflows',
     ],
     skills: ['typescript', 'react', 'nodejs', 'git', 'linux'],
-    location: 'Florianópolis, SC',
+    location: 'Florianópolis, SC · Remote',
     period: 'Jan 2025 - Present',
   },
   {
@@ -487,26 +493,38 @@ export const experiencesEn: ExperienceItem[] = [
 
 export const educationEn: ExperienceItem[] = [
   {
-    role: 'Systems Analysis and Development',
-    company: 'UniBF',
-    type: 'Technologist Degree · Remote learning',
+    role: 'Systems Analysis and Development (ADS)',
+    company: 'ETEP',
+    type: 'Technologist Degree · Completed',
     description:
       'Higher education program in Systems Analysis and Development, with practical training to design, implement, test, and maintain computer systems.',
-    period: 'May 2025 - Oct 2026',
+    period: 'Completed Nov 18, 2026',
   },
   {
     role: 'Software Engineering',
-    company: 'UniCesumar',
-    type: "Bachelor's Degree · Remote learning",
+    company: 'UniFatecie',
+    type: "Bachelor's Degree · In progress",
     description:
       'Bachelor program in Software Engineering, focused on the software lifecycle, systems architecture, quality, and requirements engineering.',
-    highlights: [
-      'Computer fundamentals and architecture',
-      'Contemporary and cross-disciplinary studies',
-      'Software development, optimization, and evaluation',
-    ],
     skills: ['softwareEngineering', 'logicProgramming'],
-    period: 'Sep 2023 - Oct 2027',
+    period: 'In progress',
+  },
+  {
+    role: 'Postgraduate in Teaching',
+    company: 'FACUVALE',
+    type: 'Postgraduate · In progress',
+    description:
+      'Postgraduate program in Teaching focused on didactics, higher education, and structured technical knowledge sharing.',
+    period: 'In progress',
+  },
+  {
+    role: 'Introductory & Advanced MCP (MCP Advanced)',
+    company: 'Claude Academy',
+    type: 'Certification · Completed',
+    description:
+      'Introductory and advanced training in Model Context Protocol (MCP), applied to building and publishing a Python MCP server on GitHub.',
+    skills: ['mcp', 'python'],
+    period: 'Completed',
   },
   {
     role: 'Full Stack Web Development',

@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import SkillList from '../../components/SkillList.astro';
 import { aboutPages } from '../../data/about';
 import { localizePath } from '../../data/i18n';
 import { pageContent } from '../../data/page-content';
-import { site } from '../../data/site';
 
 const locale = 'en';
 const aboutPage = aboutPages[locale];
@@ -18,7 +18,7 @@ const content = pageContent[locale].about;
         <p class="about-intro">{aboutPage.intro}</p>
         <p class="about-location">
           <img src="/icons/location.svg" alt="" width="16" height="16" />
-          {site.location}
+          {aboutPage.location}
         </p>
       </div>
     </div>
@@ -35,6 +35,21 @@ const content = pageContent[locale].about;
             <article class="about-value-card">
               <h3>{item.title}</h3>
               <p>{item.description}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="about-stack">
+      <h2 class="about-values-title">{aboutPage.stackTitle}</h2>
+      <div class="about-values-grid">
+        {
+          aboutPage.stackGroups.map((group) => (
+            <article class="about-value-card">
+              <h3>{group.title}</h3>
+              <p>{group.usage}</p>
+              <SkillList skillIds={[...group.skills]} locale={locale} />
             </article>
           ))
         }

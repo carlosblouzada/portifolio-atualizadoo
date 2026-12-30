@@ -41,6 +41,13 @@
   color: var(--color-text-muted);
 }
 
+.home-hero-availability {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+  line-height: 1.5;
+}
+
 .home-hero-tagline {
   font-size: clamp(1rem, 2.5vw, 1.125rem);
   color: var(--color-text-muted);

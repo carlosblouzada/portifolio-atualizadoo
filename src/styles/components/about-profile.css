@@ -48,6 +48,14 @@
   margin-bottom: 2.5rem;
 }
 
+.about-stack {
+  margin-bottom: 2.5rem;
+}
+
+.about-stack .about-value-card p {
+  margin-bottom: 0.75rem;
+}
+
 .about-values-title {
   font-size: 1rem;
   font-weight: 600;
