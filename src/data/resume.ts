@@ -147,16 +147,16 @@ export const resumeEn: ResumeContent = {
       subtitle: 'Status: Delivered · In production',
       period: '2026',
       description:
-        'Problem: compounding pharmacy needed reliable backup and organized search for WhatsApp customer conversations. Role: Full-Stack Developer & Automation. Built automated message capture, storage, and management panel.',
-      stack: 'TypeScript, Node.js, Evolution API, PostgreSQL, Docker, VPS',
+        'Problem: compounding pharmacy needed reliable backup and search across 7,000+ WhatsApp conversations. Role: Full-Stack & Automation Developer. Built automatic sync every 5 minutes, full-text search, OCR, and AI classification.',
+      stack: 'React, TypeScript, Node.js, Supabase, PostgreSQL, Evolution API, Docker, VPS',
     },
     {
       title: 'Zero1',
-      subtitle: 'Status: Delivered · In production',
+      subtitle: 'Status: In daily operation',
       period: '2026',
       description:
-        'Problem: manual inventory tracking caused stockouts and slow checks in a burger restaurant. Role: Full-Stack Developer & Automation. Built app, automated restock alerts, and instant inventory queries via WhatsApp.',
-      stack: 'React, TypeScript, Node.js, n8n, Evolution API, PostgreSQL',
+        'Problem: manual counter inventory checks caused stockouts in a burger restaurant. Role: Full-Stack & Automation Developer. Built Android tablet app plus AI WhatsApp inventory updates and alerts via n8n, Evolution API, Docker, and VPS.',
+      stack: 'Android, Kotlin, TypeScript, Node.js, n8n, Evolution API, PostgreSQL, Docker, VPS',
     },
     {
       title: 'Custom Shopify Storefront',
@@ -167,12 +167,37 @@ export const resumeEn: ResumeContent = {
       stack: 'React, Next.js, TypeScript, Shopify',
     },
     {
+      title: 'CVE Simulados',
+      subtitle: 'Status: Published on GitHub',
+      period: '2026',
+      url: 'https://github.com/carlosblouzada/cve',
+      description:
+        'Practice platform with 150-question bank, 30-question mock exams, performance dashboard, and ranking.',
+      stack: 'Next.js, TypeScript, Supabase',
+    },
+    {
+      title: 'Concurso Inteligente',
+      subtitle: 'Status: Delivered',
+      period: '2026',
+      description:
+        'Adaptive study platform with AI & OCR question extraction and human review before publishing.',
+      stack: 'React, TypeScript, Supabase, PostgreSQL',
+    },
+    {
+      title: 'inRun',
+      subtitle: 'Status: In development',
+      period: '2026',
+      description:
+        'Offline-first running app with background GPS tracking, splits, and personal records.',
+      stack: 'React Native, Expo, TypeScript, Supabase, PostGIS',
+    },
+    {
       title: 'my-first-mcp',
       subtitle: 'Status: Published on GitHub',
       period: '2026',
       url: 'https://github.com/carlosblouzada/my-first-mcp',
       description:
-        'Problem: connect AI assistants to custom tools and local data via standardized protocol. Role: Developer. Built and published first Python MCP server on GitHub after Claude Academy MCP training.',
+        'Python MCP server with Tools, URI Resources, and Prompt, tested in MCP Inspector after Claude Academy MCP certifications.',
       stack: 'Python, MCP, Git/GitHub',
     },
     {
@@ -211,22 +236,42 @@ export const resumeEn: ResumeContent = {
       period: 'In progress',
     },
     {
-      degree: 'Introductory & Advanced MCP (MCP Advanced)',
+      degree: 'Model Context Protocol Advanced Topics & Introduction to Model Context Protocol',
       school: 'Claude Academy',
       period: 'Completed',
     },
     {
+      degree: 'Node.js and Modern APIs',
+      school: 'IFRS — Brazil',
+      period: '',
+    },
+    {
+      degree: 'Databases, PHP, and JavaScript',
+      school: 'IFSul — Brazil',
+      period: '',
+    },
+    {
+      degree: 'Introduction to Git and GitHub',
+      school: 'FGV — Brazil',
+      period: '',
+    },
+    {
       degree: 'Full-Stack Web Development Bootcamp',
       school: 'Labenu — Brazil',
-      period: 'Aug 2022 – Mar 2023',
+      period: 'Sep 2022 – Mar 2023',
       note: 'Intensive program covering front-end (React, JavaScript) and back-end (Node.js, REST APIs, databases).',
+    },
+    {
+      degree: 'Information & Communication Technology and Programming Logic',
+      school: 'SENAI — Brazil',
+      period: '',
     },
   ],
   additionalInfo: [
     'Availability: Immediate availability for remote Full-Stack Development and IT Support (Brazil and Portugal, working Portugal business hours)',
     'Active Brazilian CNPJ for B2B contracts',
     'Valid passport',
-    'Languages: Portuguese (native), English (intermediate — daily technical and professional use), Spanish (basic)',
+    'Languages: Portuguese (native), English (basic, with technical documentation reading), Spanish (basic)',
   ],
 };
 
@@ -325,16 +370,16 @@ export const resumePt: ResumeContent = {
       subtitle: 'Status: Entregue · Em produção',
       period: '2026',
       description:
-        'Problema: farmácia de manipulação precisava de backup confiável e consulta estruturada das conversas no WhatsApp. Papel: Desenvolvedor Full-Stack e Automação. Entregou captura automática, armazenamento seguro e painel de gestão.',
-      stack: 'TypeScript, Node.js, Evolution API, PostgreSQL, Docker, VPS',
+        'Problema: farmácia de manipulação precisava de backup confiável e busca em mais de 7 mil conversas no WhatsApp. Papel: Desenvolvedor Full-Stack e Automação. Entregou sincronização automática a cada 5 minutos, busca full-text, OCR e classificação com IA.',
+      stack: 'React, TypeScript, Node.js, Supabase, PostgreSQL, Evolution API, Docker, VPS',
     },
     {
       title: 'Zero1',
-      subtitle: 'Status: Entregue · Em produção',
+      subtitle: 'Status: Em uso na operação',
       period: '2026',
       description:
-        'Problema: controle manual de estoque em hamburgueria gerava rupturas e conferência lenta. Papel: Desenvolvedor Full-Stack e Automação. Entregou aplicativo, alertas automáticos de estoque baixo e consulta direta pelo WhatsApp.',
-      stack: 'React, TypeScript, Node.js, n8n, Evolution API, PostgreSQL',
+        'Problema: conferência manual de estoque item a item no balcão gerava rupturas na hamburgueria. Papel: Desenvolvedor Full-Stack e Automação. Entregou app Android em tablet e atendimento por WhatsApp com IA para adição/subtração no banco e alertas via n8n, Evolution API, Docker e VPS.',
+      stack: 'Android, Kotlin, TypeScript, Node.js, n8n, Evolution API, PostgreSQL, Docker, VPS',
     },
     {
       title: 'Shopify front-end próprio',
@@ -345,12 +390,37 @@ export const resumePt: ResumeContent = {
       stack: 'React, Next.js, TypeScript, Shopify',
     },
     {
+      title: 'CVE Simulados',
+      subtitle: 'Status: Publicado no GitHub',
+      period: '2026',
+      url: 'https://github.com/carlosblouzada/cve',
+      description:
+        'Treino com banco de 150 questões, simulados de 30 questões, painel de desempenho e ranking.',
+      stack: 'Next.js, TypeScript, Supabase',
+    },
+    {
+      title: 'Concurso Inteligente',
+      subtitle: 'Status: Entregue',
+      period: '2026',
+      description:
+        'Estudos adaptativos com extração de questões por IA e OCR e revisão humana antes da publicação.',
+      stack: 'React, TypeScript, Supabase, PostgreSQL',
+    },
+    {
+      title: 'inRun',
+      subtitle: 'Status: Em desenvolvimento',
+      period: '2026',
+      description:
+        'Aplicativo de corrida offline-first com GPS em segundo plano, splits e recordes pessoais.',
+      stack: 'React Native, Expo, TypeScript, Supabase, PostGIS',
+    },
+    {
       title: 'my-first-mcp',
       subtitle: 'Status: Publicado no GitHub',
       period: '2026',
       url: 'https://github.com/carlosblouzada/my-first-mcp',
       description:
-        'Problema: conectar assistentes de IA a ferramentas e dados locais por protocolo padronizado. Papel: Desenvolvedor. Primeiro servidor MCP em Python publicado no GitHub após concluir MCP Introdutório e Avançado na Claude Academy.',
+        'Servidor MCP em Python com Tools, Resources por URI e Prompt, testado no MCP Inspector após certificações MCP na Claude Academy.',
       stack: 'Python, MCP, Git/GitHub',
     },
     {
@@ -389,21 +459,41 @@ export const resumePt: ResumeContent = {
       period: 'Em curso',
     },
     {
-      degree: 'MCP Introdutório e Avançado (MCP Advanced)',
+      degree: 'Model Context Protocol Advanced Topics & Introduction to Model Context Protocol',
       school: 'Claude Academy',
       period: 'Concluído',
     },
     {
+      degree: 'Node.js e APIs Modernas',
+      school: 'IFRS — Brasil',
+      period: '',
+    },
+    {
+      degree: 'Banco de Dados, PHP e JavaScript',
+      school: 'IFSul — Brasil',
+      period: '',
+    },
+    {
+      degree: 'Introdução ao Git e GitHub',
+      school: 'FGV — Brasil',
+      period: '',
+    },
+    {
       degree: 'Bootcamp Desenvolvimento Web Full Stack',
       school: 'Labenu — Brasil',
-      period: 'ago 2022 – mar 2023',
+      period: 'set 2022 – mar 2023',
       note: 'Programa intensivo com front-end (React, JavaScript) e back-end (Node.js, REST APIs, bancos de dados).',
+    },
+    {
+      degree: 'Tecnologias de Informação e Comunicação e Lógica de Programação',
+      school: 'SENAI — Brasil',
+      period: '',
     },
   ],
   additionalInfo: [
     'Disponibilidade: Imediata para atuação remota em Desenvolvimento Full-Stack e Suporte de TI (Brasil e Portugal, no horário de Portugal)',
     'CNPJ ativo para contratação PJ / prestação de serviços',
     'Passaporte válido',
-    'Idiomas: Português (nativo), Inglês (intermediário — uso diário em ferramentas técnicas e comunicação), Espanhol (básico)',
+    'Idiomas: Português (nativo), Inglês (básico, com leitura de documentação técnica), Espanhol (básico)',
   ],
 };

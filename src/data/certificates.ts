@@ -15,21 +15,49 @@ export interface CertificateItem {
 
 export const certificates: CertificateItem[] = [
   {
-    title: 'MCP Advanced (Model Context Protocol Avançado)',
+    title: 'Model Context Protocol Advanced Topics',
     issuer: 'Claude Academy',
     issuedDate: '2026',
     description:
-      'Formação avançada em Model Context Protocol (MCP), com foco em construção de servidores MCP, ferramentas e integração com agentes de IA.',
+      'Formação avançada em Model Context Protocol (MCP), com foco em construção de servidores MCP, Tools, Resources por URI, Prompts e integração com agentes de IA.',
     skills: ['mcp', 'python'],
     credentialUrl: 'https://github.com/carlosblouzada/my-first-mcp',
   },
   {
-    title: 'MCP Introdutório (Model Context Protocol)',
+    title: 'Introduction to Model Context Protocol',
     issuer: 'Claude Academy',
     issuedDate: '2026',
     description:
       'Fundamentos do Model Context Protocol (MCP) para conexão estruturada entre modelos de IA, ferramentas e fontes de dados.',
     skills: ['mcp'],
+  },
+  {
+    title: 'Node.js e APIs Modernas',
+    issuer: 'IFRS',
+    issuedDate: 'Formação complementar',
+    description: 'Desenvolvimento de APIs REST modernas e serviços back-end com Node.js.',
+    skills: ['nodejs'],
+  },
+  {
+    title: 'Banco de Dados, PHP e JavaScript',
+    issuer: 'IFSul',
+    issuedDate: 'Formação complementar',
+    description: 'Modelagem e consultas em bancos de dados relacionais integrados a PHP e JavaScript.',
+    skills: ['php', 'javascript', 'mysql', 'postgresql'],
+  },
+  {
+    title: 'Introdução ao Git e GitHub',
+    issuer: 'FGV',
+    issuedDate: 'Formação complementar',
+    description: 'Controle de versão, branches, fluxo colaborativo e publicação de projetos no GitHub.',
+    skills: ['git'],
+  },
+  {
+    title: 'Tecnologias de Informação e Comunicação e Lógica de Programação',
+    issuer: 'SENAI',
+    issuedDate: 'Formação complementar',
+    description: 'Fundamentos de TI, comunicação técnica e lógica de programação.',
+    skills: ['logicProgramming'],
   },
   {
     title: 'Desenvolva um jogo e Pratique Lógica de Programação: JavaScript e HTML',
@@ -68,21 +96,49 @@ export const certificates: CertificateItem[] = [
 
 export const certificatesEn: CertificateItem[] = [
   {
-    title: 'MCP Advanced (Model Context Protocol)',
+    title: 'Model Context Protocol Advanced Topics',
     issuer: 'Claude Academy',
     issuedDate: '2026',
     description:
-      'Advanced training in Model Context Protocol (MCP), focused on building MCP servers, tools, and AI agent integrations.',
+      'Advanced training in Model Context Protocol (MCP), focused on building MCP servers, Tools, URI Resources, Prompts, and AI agent integrations.',
     skills: ['mcp', 'python'],
     credentialUrl: 'https://github.com/carlosblouzada/my-first-mcp',
   },
   {
-    title: 'Introductory MCP (Model Context Protocol)',
+    title: 'Introduction to Model Context Protocol',
     issuer: 'Claude Academy',
     issuedDate: '2026',
     description:
       'Fundamentals of Model Context Protocol (MCP) for structured integration between AI models, tools, and data sources.',
     skills: ['mcp'],
+  },
+  {
+    title: 'Node.js and Modern APIs',
+    issuer: 'IFRS',
+    issuedDate: 'Complementary training',
+    description: 'Building modern REST APIs and back-end services with Node.js.',
+    skills: ['nodejs'],
+  },
+  {
+    title: 'Databases, PHP, and JavaScript',
+    issuer: 'IFSul',
+    issuedDate: 'Complementary training',
+    description: 'Relational database modeling and queries integrated with PHP and JavaScript.',
+    skills: ['php', 'javascript', 'mysql', 'postgresql'],
+  },
+  {
+    title: 'Introduction to Git and GitHub',
+    issuer: 'FGV',
+    issuedDate: 'Complementary training',
+    description: 'Version control, branching workflows, and collaborative project publishing on GitHub.',
+    skills: ['git'],
+  },
+  {
+    title: 'Information & Communication Technology and Programming Logic',
+    issuer: 'SENAI',
+    issuedDate: 'Complementary training',
+    description: 'IT fundamentals, technical communication, and programming logic.',
+    skills: ['logicProgramming'],
   },
   {
     title: 'Develop a Game and Practice Programming Logic: JavaScript and HTML',
